@@ -19,7 +19,9 @@
 
   <p>
     <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
-    <a href="mailto:abidasadiq06@gmail.com"><img src="https://img.shields.io/badge/📧_abidasadiq06@gmail.com-1e1e2e?style=for-the-badge" /></a>
+    <a href="mailto:abidasadiq06@gmail.com">
+      <img src="https://img.shields.io/badge/📧_Email-1e1e2e?style=for-the-badge" />
+    </a>
     <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
     <img src="https://img.shields.io/badge/💡_Always_Learning-1e1e2e?style=for-the-badge" />
   </p>
@@ -28,32 +30,32 @@
 
   <p align="left">
 
-    <a href="https://dev.to">
-      <img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logoColor=white" />
+    <a href="https://github.com/Abida">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
     </a>
 
-    <a href="https://discord.com">
-      <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logoColor=white" />
+    <a href="https://linkedin.com/in/abida">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
 
-    <a href="https://github.com">
-      <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
+    <a href="https://instagram.com/abida">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
     </a>
 
-    <a href="https://instagram.com">
-      <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logoColor=white" />
+    <a href="https://x.com/abida">
+      <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
     </a>
 
-    <a href="https://linkedin.com">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
+    <a href="https://dev.to/abida">
+      <img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" />
     </a>
 
-    <a href="https://x.com">
-      <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logoColor=white" />
+    <a href="https://youtube.com/@abida">
+      <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
     </a>
 
-    <a href="https://youtube.com">
-      <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logoColor=white" />
+    <a href="https://discord.com/users/abida">
+      <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
     </a>
 
   </p>
@@ -83,25 +85,15 @@
 
 <td width="50%" align="center">
 
-<h3>📚 Frameworks & Libraries</h3>
+<h3>🗄️ Databases</h3>
 
-<img src="https://skillicons.dev/icons?i=django,flask,bootstrap" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 
 </td>
 
 </tr>
 
 <tr>
-
-<td width="50%" align="center">
-
-<h3>🗄️ Databases</h3>
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-
-<br/><br/>
-
-</td>
 
 <td width="50%" align="center">
 
@@ -121,7 +113,7 @@
 
 <div align="center">
   <br/>
-  <img src="https://streak-stats.demolab.com?user=Abida&theme=dark&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=Abida&theme=dark&hide_border=true" />
 </div>
 
 ---
