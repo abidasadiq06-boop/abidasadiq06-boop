@@ -13,15 +13,17 @@
 
   <p>
     Passionate software developer with a strong interest in building efficient, user-friendly, and scalable applications.
-    I enjoy turning ideas into practical solutions through clean code and continuous learning. With experience in Python, Java,
-    web technologies, databases, and scripting, I am always eager to explore new tools and improve my skills while creating meaningful digital experiences.
+    I enjoy turning ideas into practical solutions through clean code and continuous learning.
+    With experience in Python, Java, web technologies, databases, and scripting, I am always eager to explore new tools and improve my skills while creating meaningful digital experiences.
   </p>
 
   <p>
     <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
+
     <a href="mailto:abidasadiq06@gmail.com">
       <img src="https://img.shields.io/badge/📧_Email-1e1e2e?style=for-the-badge" />
     </a>
+
     <img src="https://img.shields.io/badge/🤝_Open_to_Collaboration-1e1e2e?style=for-the-badge" />
     <img src="https://img.shields.io/badge/💡_Always_Learning-1e1e2e?style=for-the-badge" />
   </p>
@@ -60,7 +62,7 @@
 
   </p>
 
-  <img src="https://komarev.com/ghpvc/?username=Abida&style=flat-square&color=blue" alt="Profile Visit"/>
+  <img src="https://komarev.com/ghpvc/?username=Abida&style=flat-square&color=blue" alt="Profile Views"/>
 </div>
 
 <br clear="all" />
@@ -78,8 +80,6 @@
 <h3>💻 Programming Languages</h3>
 
 <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,sql" />
-
-<br/><br/>
 
 </td>
 
@@ -112,7 +112,6 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <br/>
   <img src="https://streak-stats.demolab.com?user=Abida&theme=dark&hide_border=true" />
 </div>
 
