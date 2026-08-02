@@ -26,44 +26,7 @@
     <img src="https://img.shields.io/badge/💡_Always_Learning-1e1e2e?style=for-the-badge" />
   </p>
 
-  <h3>🌐 Socials</h3>
-
-  <p align="left">
-
-    <a href="https://github.com/Abida">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-    </a>
-
-    <a href="https://linkedin.com/in/abida">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-
-    <a href="https://instagram.com/abida">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-    </a>
-
-    <a href="https://x.com/abida">
-      <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-    </a>
-
-    <a href="https://dev.to/abida">
-      <img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" />
-    </a>
-
-    <a href="https://youtube.com/@abida">
-      <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-    </a>
-
-    <a href="https://discord.com/users/abida">
-      <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-    </a>
-
-  </p>
-
-  <img src="https://komarev.com/ghpvc/?username=Abida&style=flat-square&color=blue" alt="Profile Visit"/>
-</div>
-
-<br clear="all" />
+ 
 
 ## 🛠️ Skills
 
